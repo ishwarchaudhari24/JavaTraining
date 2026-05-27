@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;03_HibernateMappings&apos;" description="Copy Project &apos;03_HibernateMappings&apos;" destination="C:/ISHWAR/JAVA_Training/Hibernate" element="/03_HibernateMappings" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="03_OneToMany" stamp="1779439465375"/>
+</session>

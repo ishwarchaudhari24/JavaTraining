@@ -1,0 +1,6 @@
+package com.msedcl.main.entity;
+
+public class UserDetails 
+{
+
+}

@@ -1,0 +1,16 @@
+package com.msedcl.main.entity;
+
+
+public class Login
+{
+	private String loginId;
+	private String password;
+	private int invalid_login_count;
+	private int max_invalid_login_count;
+	private String status_cd;
+	
+	invalid_login_count int,
+    max_invalid_login_count int,
+    status_cd  varchar(10) not null
+
+}

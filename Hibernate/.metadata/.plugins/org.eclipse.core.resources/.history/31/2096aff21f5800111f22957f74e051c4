@@ -1,0 +1,74 @@
+package com.msedcl.main.repository;
+
+import java.util.List;
+
+import com.msedcl.main.entity.Employee;
+import com.msedcl.main.util.HibernateUtil;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.EntityTransaction;
+
+public class EmployeeRepositoryImpl implements EmployeeRepository 
+{
+	private EntityManager entityManager;
+	private EntityTransaction entityTransaction;
+	
+	@Override
+	public Employee getEmployeeByEmployeeId(int employeeId) 
+	{
+		entityManager = HibernateUtil.getEntityManager();
+		
+		
+		Employee existingEmployee = entityManager.find(Employee.class, employeeId);
+		
+		if(existingEmployee!=null)
+			return employee;
+		else
+			return null;
+		entityManager.close();
+		
+	}
+
+	@Override
+	public Employee addNewEmployee(Employee employee)	
+	{
+		entityManager = HibernateUtil.getEntityManager();
+		entityTransaction = entityManager.getTransaction();
+		entityTransaction.begin();
+		entityManager.persist(employee);
+		entityTransaction.commit();
+		entityManager.close();
+		return employee;
+	}
+
+	@Override
+	public Employee updateEmployee(Employee employee) 
+	{
+		entityManager = HibernateUtil.getEntityManager();
+		entityTransaction = entityManager.getTransaction();
+		entityTransaction.begin();
+		entityManager.merge(employee);
+		entityTransaction.commit();
+		entityManager.close();
+		return employee;
+	}
+
+	@Override
+	public boolean deleteEmployeeByEmployeeId(int employeeId) 
+	{
+		entityManager = HibernateUtil.getEntityManager();
+		entityTransaction = entityManager.getTransaction();
+		entityTransaction.begin();
+		entityManager.merge(employeeId);
+		entityTransaction.commit();
+		entityManager.close();
+		return false;
+	}
+
+	@Override
+	public List<Employee> getAllEmployeeList() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

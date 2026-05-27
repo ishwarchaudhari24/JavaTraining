@@ -1,0 +1,31 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.CalculateBill;
+import com.msedcl.training.lambda.Calculations;
+
+public class CalculateBillMain {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		double quantity = 10;
+		double gstRate = 18;
+		
+		CalculateBill calculate = null;
+		
+		//double result = calculate.doCalculateBillWithGST(quantity, gstRate) / 100;
+		
+		printResult( (a,b) -> a * b, 10 , 20 );
+		///System.out.println(" Result : "+result);
+		
+		
+
+	}
+
+	public static void printResult(CalculateBill calculate, double numberOne, double numberTwo)
+	{
+		double result = calculate.doCalculateBillWithGST(numberOne, numberTwo);
+		System.out.println("Result of "+numberOne+" and "+numberTwo +" is : "+result);
+	}
+
+}

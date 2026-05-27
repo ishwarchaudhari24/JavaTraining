@@ -1,0 +1,17 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.Person;
+
+public class PersonMain {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		Person person1 = new Person("ISHWAR","CHAUDHARI" , 30);
+		Person person2 = new Person("I2","CHAUDHARI" , 32);
+		Person person3 = new Person("I3","CHAUDHARI" , 33);
+		Person person4 = new Person("I4","CHAUDHARI" , 34);
+
+	}
+
+}

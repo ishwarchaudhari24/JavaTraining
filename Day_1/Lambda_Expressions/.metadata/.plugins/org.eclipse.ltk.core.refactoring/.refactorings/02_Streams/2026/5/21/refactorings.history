@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.msedcl.main.main&apos; to &apos;com.msedcl.main&apos;&#x0D;&#x0A;- Original project: &apos;02_Streams&apos;&#x0D;&#x0A;- Original element: &apos;02_Streams/src/com.msedcl.main.main&apos;&#x0D;&#x0A;- Renamed element: &apos;02_Streams/src/com.msedcl.main&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.msedcl.main.main&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;com.msedcl.main.main" name="com.msedcl.main" qualified="false" references="true" stamp="1779275632868" textual="false" version="1.0"/>
+</session>

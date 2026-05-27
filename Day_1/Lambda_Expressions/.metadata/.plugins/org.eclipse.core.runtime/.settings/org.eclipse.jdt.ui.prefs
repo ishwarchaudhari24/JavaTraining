@@ -1,0 +1,10 @@
+content_assist_lru_history=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><history maxLHS\="100" maxRHS\="10"><lhs name\="com.msedcl.training.lambda.Greetings"><rhs name\="com.msedcl.training.lambda.GoodMorning"/><rhs name\="com.msedcl.training.lambda.GoodAfternoon"/></lhs><lhs name\="com.msedcl.training.lambda.GoodMorning"><rhs name\="com.msedcl.training.lambda.GoodMorning"/></lhs><lhs name\="com.msedcl.training.lambda.Calculations"><rhs name\="com.msedcl.training.lambda.Addition"/></lhs><lhs name\="java.util.Iterator"><rhs name\="java.util.Scanner"/></lhs><lhs name\="java.io.Closeable"><rhs name\="java.util.Scanner"/></lhs><lhs name\="java.lang.AutoCloseable"><rhs name\="java.util.Scanner"/></lhs><lhs name\="com.msedcl.training.lambda.Person"><rhs name\="com.msedcl.training.lambda.Person"/></lhs><lhs name\="java.util.Comparator"><rhs name\="com.msedcl.training.lambda.SortByLastName"/></lhs><lhs name\="com.msedcl.training.lambda.SortByLastName"><rhs name\="com.msedcl.training.lambda.SortByLastName"/></lhs><lhs name\="com.msedcl.training.lambda.Condition"><rhs name\="com.msedcl.training.lambda.LastNameStartsWithG"/></lhs></history>
+content_assist_number_of_computers=14
+content_assist_proposals_background=255,255,255
+content_assist_proposals_foreground=0,0,0
+eclipse.preferences.version=1
+org.eclipse.jdt.ui.formatterprofiles.version=23
+spelling_locale_initialized=true
+typefilter_migrated_2=true
+useAnnotationsPrefPage=true
+useQuickDiffPrefPage=true

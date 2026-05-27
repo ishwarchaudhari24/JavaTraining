@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.Greetings"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.GoodMorning"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.GoodAfternoon"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.CalulationsMain"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.Calculations"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.Addition"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.CalculateBill"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.lang.reflect.Array"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.SortByLastName"/>
+    <fullyQualifiedTypeName name="java.util.Comparator"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.Person"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.Condition"/>
+    <fullyQualifiedTypeName name="com.msedcl.training.lambda.LastNameStartsWithG"/>
+    <fullyQualifiedTypeName name="java.util.function.Predicate"/>
+    <fullyQualifiedTypeName name="java.util.function.Consumer"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="com.msedcl.main.domain.Person"/>
+</qualifiedTypeNameHistroy>

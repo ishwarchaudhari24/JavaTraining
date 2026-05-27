@@ -1,0 +1,21 @@
+package com.msedcl.main;
+
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+
+public class StreamsMain {
+
+	public static void main(String[] args) 
+	{
+		List<String> names = Arrays.asList("Ishwar", "Bahubali", "Trupti");
+		
+		for (String name : names) 
+		{
+			if(!name.equals("Bahubali"))
+				System.out.println(name);
+		}
+
+	}
+
+}

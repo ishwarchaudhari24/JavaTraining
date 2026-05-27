@@ -1,0 +1,8 @@
+package com.msedcl.training.lambda;
+
+import java.util.Comparator;
+
+public class SortByLastName implements Comparator<Person>  
+{
+
+}

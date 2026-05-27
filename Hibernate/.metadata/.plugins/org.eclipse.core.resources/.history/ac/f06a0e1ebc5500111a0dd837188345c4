@@ -1,0 +1,54 @@
+package com.msedcl.main.entity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+public class Department 
+{
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	@Column(name = "DEPARTMENT_id")
+	private int departmentId;
+	
+	@Column(name = "DEPARTMENT_name", length = 50, nullable = false)
+	private String departmentName;
+	
+	
+	
+	public Department() {
+		// TODO Auto-generated constructor stub
+	}
+
+	public Department(int departmentId, String departmentName) {
+		super();
+		this.departmentId = departmentId;
+		this.departmentName = departmentName;
+	}
+
+	public int getDepartmentId() {
+		return departmentId;
+	}
+
+	public void setDepartmentId(int departmentId) {
+		this.departmentId = departmentId;
+	}
+
+	public String getDepartmentName() {
+		return departmentName;
+	}
+
+	public void setDepartmentName(String departmentName) {
+		this.departmentName = departmentName;
+	}
+
+	@Override
+	public String toString() {
+		return "Department [departmentId=" + departmentId + ", departmentName=" + departmentName + "]";
+	}
+	
+	
+	
+
+}

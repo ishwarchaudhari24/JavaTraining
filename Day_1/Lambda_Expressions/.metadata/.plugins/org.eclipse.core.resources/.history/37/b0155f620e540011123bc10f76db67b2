@@ -1,0 +1,6 @@
+package com.msedcl.training.lambda;
+
+public class GoodAfternoon implements Greetings
+{
+
+}

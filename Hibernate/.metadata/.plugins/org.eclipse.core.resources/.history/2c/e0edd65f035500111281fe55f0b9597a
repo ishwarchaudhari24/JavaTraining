@@ -1,0 +1,20 @@
+package com.msedcl.main;
+
+import java.util.Scanner;
+
+import com.msedcl.main.entity.Employee;
+
+public class ValidateLoginDetailsMain 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scanner = new Scanner(System.in);
+		int loginId;
+		
+		System.out.println("Enter Login ID :");			
+		loginId = scanner.nextInt();					
+		getEmployeeByEmployeeId( loginId );
+				
+	}
+
+}

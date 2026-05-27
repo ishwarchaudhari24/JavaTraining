@@ -1,0 +1,39 @@
+package com.msedcl.main.repository;
+
+import java.util.List;
+
+import com.msedcl.main.entity.Employee;
+
+public class EmployeeRepositoryImpl implements EmployeeRepository {
+
+	@Override
+	public Employee getEmployeeByEmployeeId(int employeeId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Employee addNewEmployee(Employee employee) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Employee updateEmployee(Employee employee) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public boolean deleteEmployeeByEmployeeId(int employeeId) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+	@Override
+	public List<Employee> getAllEmployeeList() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

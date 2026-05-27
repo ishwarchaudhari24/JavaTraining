@@ -1,0 +1,24 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.Addition;
+import com.msedcl.training.lambda.Calculations;
+
+public class CalculationsMainV2 {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+
+		Calculations calculations = null;
+		calculations = new Addition();
+		printResult(calculations);
+		
+	}
+	
+	public static void printResult(Calculations calculations)
+	{
+		double result = calculations.doCalculations(10, 20);
+		System.out.println("Result : "+result);
+	}
+
+}

@@ -1,0 +1,64 @@
+
+Computer Name : SPAN-26
+
+
+https://github.com/vivek-gohil/Batch-2-MSEDCL
+
+Link For JSP and Servlet course
+https://youtu.be/b42CJ0r-1to?si=JupF1NiPHN9gklYS
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Root element of JPA configuration. Defines persistence units and database 
+	configuration. -->
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+	version="3.0">
+	<persistence-unit name="employee-unit">
+		<class>com.msedcl.main.entity.EmployeeDetails</class>
+		<properties>
+			<!--MYSQL Properties-->
+			<property name="jakarta.persistence.jdbc.driver"
+				value="com.mysql.cj.jdbc.Driver" />
+			<property name="jakarta.persistence.jdbc.url"
+				value="jdbc:mysql://localhost:3306/msedcldb" />
+			<property name="jakarta.persistence.jdbc.user" value="root" />
+			<property name="jakarta.persistence.jdbc.password" value="root123" />
+
+			<!--Hibernate Properties-->
+			<property name="hibernate.show_sql" value="true" />
+			<property name="hibernate.format_sql" value="true" />
+			<property name="hibernate.hbm2ddl.auto" value="none" />
+		</properties>
+	</persistence-unit>
+</persistence>
+
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+		int employeeId, choice;
+		String name, continueChoice;
+		double salary;
+
+		do {
+			System.out.println("Menu");
+			System.out.println("1. Add New Employee");
+			System.out.println("Enter your choice");
+			choice = scanner.nextInt();
+			switch (choice) {
+			case 1:
+				System.out.println("Enter Name");
+				name = scanner.next();
+				System.out.println("Enter Salary");
+				salary = scanner.nextDouble();
+				Employee employee = new Employee(0, name, salary);
+				addNewEmployee(employee);
+				break;
+
+			default:
+				System.out.println("Invalid Choice");
+				break;
+			}
+			System.out.println("Do you want to continue?");
+			continueChoice = scanner.next();
+		} while (continueChoice.equals("yes"));
+
+	}
+

@@ -1,0 +1,11 @@
+package com.msedcl.training;
+
+public class CalulationsMain 
+{
+	public static void main(String[] args) 
+	{
+		
+		
+	}
+
+}

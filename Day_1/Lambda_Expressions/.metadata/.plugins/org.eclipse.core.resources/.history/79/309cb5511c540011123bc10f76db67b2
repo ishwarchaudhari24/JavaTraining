@@ -1,0 +1,22 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.CalculateBill;
+
+public class CalculateBillMain {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		double quantity = 10;
+		double gstRate = 18;
+		
+		CalculateBill calculate = null;
+		
+		double result = calculate.doCalculateBillWithGST(quantity, gstRate) / 100;
+		System.out.println(" Result : "+result);
+		
+		
+
+	}
+
+}

@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\ISHWAR\JAVA_Training\Day_1\Lambda_Expressions\.metadata\.plugins\org.eclipse.jdt.core
+2688542993.index
+1865797976.index
+2166649613.index

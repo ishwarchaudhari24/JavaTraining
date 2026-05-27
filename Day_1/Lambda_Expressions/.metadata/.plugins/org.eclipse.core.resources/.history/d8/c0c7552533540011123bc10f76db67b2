@@ -1,0 +1,11 @@
+package com.msedcl.training.lambda;
+
+public class LastNameStartsWithG implements Condition 
+{
+	@Override
+	public boolean test(Person person) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

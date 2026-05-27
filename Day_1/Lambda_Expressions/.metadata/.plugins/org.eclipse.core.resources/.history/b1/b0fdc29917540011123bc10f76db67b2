@@ -1,0 +1,15 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.Calculations;
+
+public class CalculationsMainV2 {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+
+		Calculations calculate = null;
+		
+	}
+
+}

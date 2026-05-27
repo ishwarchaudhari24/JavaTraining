@@ -1,0 +1,11 @@
+package com.msedcl.training.lambda;
+
+public interface CalulateBill 
+{
+	@Override
+	public double doCalculateWithGST(double numberOne, double numberTwo) {
+		// TODO Auto-generated method stub
+		return numberOne + numberTwo;
+	}
+
+}

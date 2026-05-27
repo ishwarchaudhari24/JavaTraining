@@ -1,0 +1,39 @@
+package com.msedcl.main;
+
+import java.util.Scanner;
+
+import com.msedcl.main.entity.Employee;
+import com.msedcl.main.util.HibernateUtil;
+
+import jakarta.persistence.EntityManager;
+
+public class ValidateLoginDetailsMain 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scanner = new Scanner(System.in);
+		int loginId;
+		
+		System.out.println("Enter Login ID :");			
+		loginId = scanner.nextInt();					
+		getLoginDetailsByLoginId( loginId );
+				
+	}
+	
+	public static void getLoginDetailsByLoginId(int employeeId)
+	{
+		//1. Create EnityManager Object		
+		EntityManager entityManager = HibernateUtil.getEnityManager();
+		
+		//2. Get employee from database
+		Employee employee = entityManager.find(Employee.class, employeeId);
+		if( employee != null )
+			System.out.println(employee);
+		else
+			System.out.println("Invalid EmployeeId.");
+		
+		//3. Close EntityManager
+		entityManager.close();
+	}
+
+}

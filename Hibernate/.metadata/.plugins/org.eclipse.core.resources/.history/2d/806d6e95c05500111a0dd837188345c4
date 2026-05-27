@@ -1,0 +1,35 @@
+package com.msedcl.main;
+
+
+import java.util.List;
+
+import com.msedcl.main.entity.Department;
+import com.msedcl.main.entity.Employee;
+import com.msedcl.main.util.HibernateUtil;
+
+import jakarta.persistence.EntityManager;
+
+public class OneToManyMain {
+
+	public static void main(String[] args) 
+	{
+		select();
+
+	}
+	public static void select() 
+	{
+		EntityManager entityManager = HibernateUtil.getEntityManager();
+		
+		Department existingDepartment = entityManager.find(Department.class, 1);
+		
+		entityManager.close();
+		
+		System.out.println("existingDepartment : "+existingDepartment.getDepartmentName());
+		
+		List<Employee> employeeList = existingDepartment.getEmployeeList();
+		
+		employeeList.forEach (e -> System.out.println(e) );
+				
+	}
+
+}

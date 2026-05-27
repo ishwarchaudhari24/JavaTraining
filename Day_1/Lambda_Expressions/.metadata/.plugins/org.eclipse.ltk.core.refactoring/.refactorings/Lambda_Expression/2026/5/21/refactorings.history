@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.msedcl.training.lambda.CalulateBill&apos; to &apos;CalculateBill&apos;&#x0D;&#x0A;- Original project: &apos;Lambda_Expression&apos;&#x0D;&#x0A;- Original element: &apos;com.msedcl.training.lambda.CalulateBill&apos;&#x0D;&#x0A;- Renamed element: &apos;com.msedcl.training.lambda.CalculateBill&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;CalulateBill&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.msedcl.training.lambda{CalulateBill.java[CalulateBill" matchStrategy="1" name="CalculateBill" qualified="false" references="true" similarDeclarations="false" stamp="1779261200002" textual="false" version="1.0"/>
+</session>

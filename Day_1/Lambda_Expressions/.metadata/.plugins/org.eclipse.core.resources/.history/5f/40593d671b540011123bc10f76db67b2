@@ -1,0 +1,6 @@
+package com.msedcl.training.lambda;
+
+public interface CalculateBill 
+{
+	double doCalculateWithGST(double quantity, double gstPercentage) ;
+}

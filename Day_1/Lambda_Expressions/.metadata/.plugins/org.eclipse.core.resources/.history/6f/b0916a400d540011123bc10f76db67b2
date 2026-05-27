@@ -1,0 +1,8 @@
+package com.msedcl.training.lambda;
+
+public interface Greetings 
+{
+	void greet();
+	
+
+}

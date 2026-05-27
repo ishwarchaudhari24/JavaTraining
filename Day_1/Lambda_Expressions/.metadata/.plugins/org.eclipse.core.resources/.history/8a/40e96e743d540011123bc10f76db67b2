@@ -1,0 +1,11 @@
+package com.msedcl.main;
+
+public class StreamsMain {
+
+	public static void main(String[] args) 
+	{
+		
+
+	}
+
+}

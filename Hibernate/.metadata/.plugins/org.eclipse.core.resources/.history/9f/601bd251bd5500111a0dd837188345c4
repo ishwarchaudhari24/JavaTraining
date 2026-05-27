@@ -1,0 +1,15 @@
+package com.msedcl.main.entity;
+
+import jakarta.persistence.Column;
+
+public class Employee 
+{
+	@Column(name ="employee_id")
+	private int employeeId;
+	
+	@Column(name ="employee_name")
+	private String employeeName;
+	
+	@Column(name ="salary")
+	private int employeeName;
+}

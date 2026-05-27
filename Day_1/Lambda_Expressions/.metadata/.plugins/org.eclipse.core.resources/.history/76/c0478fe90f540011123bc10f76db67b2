@@ -1,0 +1,8 @@
+package com.msedcl.training.lambda;
+
+public interface Calculations 
+{
+	double doCalculations(double numberOne, double numberTwo);
+	
+
+}

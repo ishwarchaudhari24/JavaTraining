@@ -1,0 +1,21 @@
+package com.msedcl.training;
+
+import com.msedcl.training.lambda.GoodAfternoon;
+import com.msedcl.training.lambda.GoodMorning;
+
+public class GreetingsMain {
+
+	public static void main(String[] args)
+	{
+		// TODO Auto-generated method stub
+		
+		GoodMorning goodMorning = new GoodMorning();		
+		goodMorning.greet();
+		
+
+		goodMorning = new GoodAfternoon();		
+		goodMorning.greet();
+
+	}
+
+}

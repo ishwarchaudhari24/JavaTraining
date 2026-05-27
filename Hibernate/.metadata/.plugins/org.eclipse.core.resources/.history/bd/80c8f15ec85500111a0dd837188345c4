@@ -1,0 +1,20 @@
+package com.msedcl.main;
+
+import com.msedcl.main.util.HibernateUtil;
+
+import jakarta.persistence.EntityManager;
+
+public class ManyToOneMain {
+
+	public static void main(String[] args)
+	{
+		select();
+	}
+	
+	public static void select()
+	{
+		EntityManager entityManager = HibernateUtil.getEntityManager();
+		
+	}
+
+}

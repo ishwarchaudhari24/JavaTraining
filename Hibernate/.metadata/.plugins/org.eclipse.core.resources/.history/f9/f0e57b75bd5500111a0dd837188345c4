@@ -1,0 +1,19 @@
+package com.msedcl.main.entity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "employee_details_NEW")
+public class Employee 
+{
+	@Column(name ="employee_id")
+	private int employeeId;
+	
+	@Column(name ="employee_name")
+	private String employeeName;
+	
+	@Column(name ="salary")
+	private double salary;
+}

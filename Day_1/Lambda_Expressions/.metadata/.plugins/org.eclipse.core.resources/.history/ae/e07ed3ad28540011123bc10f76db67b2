@@ -1,0 +1,23 @@
+package com.msedcl.training;
+
+import java.lang.reflect.Array;
+import java.util.Arrays;
+
+import com.msedcl.training.lambda.Person;
+
+public class PersonMain {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+		Person person1 = new Person("Vivek","Gohil" , 36);		
+		Person person2 = new Person("Trupti","Acharekar" , 38);
+		Person person3 = new Person("Samarth","Patil" , 10);
+		Person person4 = new Person("Gurubux","Gill" , 30);
+		
+		List<Person> peopleList = Arrays.asList(person1,person2,person3,person4);
+		
+
+	}
+
+}

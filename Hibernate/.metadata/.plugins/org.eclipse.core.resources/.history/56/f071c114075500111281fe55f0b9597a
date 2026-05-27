@@ -1,0 +1,98 @@
+package com.msedcl.main;
+
+import java.util.Scanner;
+
+import com.msedcl.main.entity.Employee;
+import com.msedcl.main.entity.Login;
+import com.msedcl.main.util.HibernateUtil;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.EntityTransaction;
+
+public class ValidateLoginDetailsMain 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scanner = new Scanner(System.in);
+		int loginId;
+		
+		System.out.println("Enter Login ID :");			
+		loginId = scanner.nextInt();					
+		
+		Login loginObj = getLoginDetailsByLoginId( loginId );
+		
+		if( loginObj != null )
+		{
+			System.out.println(loginObj);	
+			
+			System.out.println("Enter Password :");			
+			String password = scanner.next();
+			
+			if( password.equals( loginObj.getPassword() ) )
+			{
+				System.out.println("Login Successfully!!!");
+			}
+			else
+			{
+				
+				int loginAttemptLeft = loginObj.getMax_invalid_login_count() - loginObj.getInvalid_login_count();
+				System.out.println("Invalid login Password, you have "+loginAttemptLeft+" attempt left.");
+			}
+			
+		}
+		else
+		{
+			System.out.println("Invalid login ID.");
+		}
+		
+				
+	}
+	
+	public static Login getLoginDetailsByLoginId(int loginId)
+	{
+		//1. Create EnityManager Object		
+		EntityManager entityManager = HibernateUtil.getEnityManager();
+		
+		//2. Get employee from database
+		Login loginObj = entityManager.find(Login.class, loginId);
+		
+		//3. Close EntityManager
+		entityManager.close();
+		return loginObj;
+	}
+	
+	public static void updateLoginFailedCount( Login login )
+	{
+		//1. Create EnityManager Object		
+		EntityManager entityManager = HibernateUtil.getEnityManager();
+		
+		//2. Create Transaction Object
+		EntityTransaction entityTransaction = entityManager.getTransaction();
+		
+		
+		//3. Get employee from database
+		Login loginObj = entityManager.find(Employee.class, employee.getEmployeeId());
+		
+		if( existingEmployee != null)
+		{
+			EntityTransaction enTransaction = entityManager.getTransaction();
+			
+			entityTransaction.begin();
+			existingEmployee.setName(employee.getName());
+			existingEmployee.setSalary(employee.getSalary());
+			
+			entityTransaction.commit();
+			System.out.println("Employee updated Successfully!");			
+		}
+		else
+		{
+			System.out.println("Invalid EmployeeId.");
+		}
+		
+		entityManager.clear();
+		
+	}
+	
+	
+
+}

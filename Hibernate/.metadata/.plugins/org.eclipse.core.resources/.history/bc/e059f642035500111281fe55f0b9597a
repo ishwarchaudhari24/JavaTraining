@@ -1,0 +1,88 @@
+package com.msedcl.main;
+
+import java.util.Scanner;
+
+import com.msedcl.main.entity.Employee;
+
+public class ValidateLoginDetailsMain 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scanner = new Scanner(System.in);
+		int loginId, choice;
+		String name, continueChoice;
+		double salary;
+
+		do 
+		{			
+			System.out.println("Enter Login ID :");			
+			choice = scanner.nextInt();
+			switch (choice) 
+			{
+				case 1:
+					System.out.println("Enter Name");
+					name = scanner.next();
+					System.out.println("Enter Salary");
+					salary = scanner.nextDouble();
+					Employee employee = new Employee(0, name, salary);
+					addNewEmployee(employee);
+					break;
+					
+				case 2:
+					System.out.println("Enter Employee Id");
+					employeeId = scanner.nextInt();								
+					getEmployeeByEmployeeId( employeeId );
+					break;
+	
+
+				case 3:
+					System.out.println("Enter Employee Id to Delete Employee ");
+					employeeId = scanner.nextInt();								
+					deleteEmployeeByEmployeeId( employeeId );
+					break;
+					
+
+				case 4:
+					System.out.println("Enter Employee Id to Update Name and Salary of existing Employee ");
+					employeeId = scanner.nextInt();
+					
+					System.out.println("Enter New Name");
+					name = scanner.next();
+					
+					System.out.println("Enter New Salary");
+					salary = scanner.nextDouble();
+					
+					employee = new Employee(employeeId, name, salary);
+					
+					updateEmployee(employee);
+					
+					break;
+					
+
+				case 5:
+					System.out.println("Enter Employee Id to Update Name and Salary of existing Employee using Merge ");
+					employeeId = scanner.nextInt();
+					
+					System.out.println("Enter New Name");
+					name = scanner.next();
+					
+					System.out.println("Enter New Salary");
+					salary = scanner.nextDouble();
+					
+					employee = new Employee(employeeId, name, salary);
+					
+					updateEmployeeWithMerge(employee);
+					
+					break;
+					
+				default:
+					System.out.println("Invalid Choice");
+					break;
+			}
+			System.out.println("Do you want to continue?");
+			continueChoice = scanner.next();
+		} while ( continueChoice.equals("yes") );
+		
+	}
+
+}
